@@ -9,6 +9,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{59EDAD57
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notify", "src\Notify\Notify.csproj", "{05F56075-300A-47AF-8C78-F18979D98DEA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notify.Tests", "tests\Notify.Tests\Notify.Tests.csproj", "{4DFB4BB2-AD1B-4D91-9A3E-3E687DEBC768}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,11 +21,16 @@ Global
 		{05F56075-300A-47AF-8C78-F18979D98DEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{05F56075-300A-47AF-8C78-F18979D98DEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{05F56075-300A-47AF-8C78-F18979D98DEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DFB4BB2-AD1B-4D91-9A3E-3E687DEBC768}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DFB4BB2-AD1B-4D91-9A3E-3E687DEBC768}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DFB4BB2-AD1B-4D91-9A3E-3E687DEBC768}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DFB4BB2-AD1B-4D91-9A3E-3E687DEBC768}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{05F56075-300A-47AF-8C78-F18979D98DEA} = {042DA4D2-4CAF-4657-B779-CE800D585A89}
+		{4DFB4BB2-AD1B-4D91-9A3E-3E687DEBC768} = {59EDAD57-B9F9-4DEF-877C-1B29268F7BD7}
 	EndGlobalSection
 EndGlobal

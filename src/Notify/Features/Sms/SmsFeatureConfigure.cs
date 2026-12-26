@@ -12,6 +12,18 @@ namespace Notify.Features.Sms
             services.AddKeyedScoped<ISmsProvider, SmsIrProvider>("SmsIrProvider");
             services.AddKeyedScoped<ISmsProvider, KavehNegarProvider>("KavehNegarProvider");
 
+            services.AddHttpClient(FarazSmsProvider.HttpClientName, client =>
+            {
+                client.BaseAddress = new Uri(FarazSmsProvider.BaseUrl);
+                client.DefaultRequestHeaders.Accept.ParseAdd("application/json");
+            });
+            services.AddKeyedScoped<ISmsProvider>("FarazSmsProvider", (serviceProvider, _) =>
+            {
+                var httpClient = serviceProvider.GetRequiredService<IHttpClientFactory>()
+                    .CreateClient(FarazSmsProvider.HttpClientName);
+                return new FarazSmsProvider(httpClient, serviceProvider.GetRequiredService<IConfiguration>());
+            });
+
             var appSetting = configuration.Get<AppSettings>();
 
             services.AddDbContext<SmsDbContext>(options =>

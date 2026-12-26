@@ -9,7 +9,8 @@
     {
         public SmsIrConfiguration SmsIr { get; set; }
         public KavehnegarConfiguration Kavehnegar { get; set; }
-        public readonly static IList<string> Providers = ["SmsIrProvider", "KavehnegarProvider"];
+        public FarazSmsConfiguration FarazSms { get; set; }
+        public readonly static IList<string> Providers = ["SmsIrProvider", "KavehnegarProvider", "FarazSmsProvider"];
     }
 
     public class SmsIrConfiguration
@@ -24,6 +25,12 @@
         public required string UserName { get; set; }
         public required string Password { get; set; }
         public required string Number { get; set; }
+    }
+
+    public class FarazSmsConfiguration
+    {
+        public required string apiKey { get; set; }
+        public required string lineNumber { get; set; }
     }
 }
 
